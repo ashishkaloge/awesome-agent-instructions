@@ -1,5 +1,9 @@
 # Repository instructions
 
+This project moved to `ashishkaloge/coding-agent-guidelines`. Make skill, guide,
+and example changes there; edit files here only to keep the pointer and existing
+links working.
+
 This repository curates instruction-writing guidance and ships the `trim-instructions`
 skill. Keep the skill self-contained under `skills/trim-instructions`.
 

@@ -1,5 +1,7 @@
 # Contributing
 
+New changes and issues go to [Coding Agent Guidelines](https://github.com/ashishkaloge/coding-agent-guidelines), where this project now lives.
+
 Add a pattern when it helps someone decide what an instruction file should
 contain. Prefer a small, useful collection over a large directory.
 
